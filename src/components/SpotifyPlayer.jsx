@@ -141,8 +141,9 @@ export default function SpotifyPlayer({ autoPlay = false }) {
       {/* Audio Element */}
       <audio
         ref={audioRef}
-        src="/Shape of My Heart_spotdown.org.mp3"
+        src="/hafizudin.mp3"
         preload="metadata"
+        loop
         onTimeUpdate={handleTimeUpdate}
         onLoadedMetadata={handleLoadedMetadata}
         onEnded={() => setPlaying(false)}
@@ -179,10 +180,10 @@ export default function SpotifyPlayer({ autoPlay = false }) {
             border: '1.5px solid #1DB954',
           }}>
             <img
-              src="/Shape of my heart Backstreet Boys.jfif"
-              alt="Shape of My Heart"
+              src="/hafiz1.jpeg"
+              alt="Hafizuddin"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-              onError={(e) => { e.target.src = '/Shape of my heart Backstreet Boys.jfif'; }}
+              onError={(e) => { e.target.src = '/hafiz1.jpeg'; }}
             />
             {playing && (
               <div className="anim-spin" style={{
@@ -200,7 +201,7 @@ export default function SpotifyPlayer({ autoPlay = false }) {
               fontSize: '0.78rem', fontWeight: 700, color: '#ffffff',
               lineHeight: 1.1, whiteSpace: 'nowrap'
             }}>
-              Shape of My Heart
+              Hafizuddin's Song
             </div>
             <div style={{
               fontSize: '0.66rem', color: '#1DB954', fontWeight: 600,
@@ -273,10 +274,10 @@ export default function SpotifyPlayer({ autoPlay = false }) {
             background: '#282828',
           }}>
             <img
-              src="/Shape of my heart Backstreet Boys.jfif"
-              alt="Shape of My Heart"
+              src="/hafiz1.jpeg"
+              alt="Hafizuddin"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-              onError={(e) => { e.target.src = '/Shape of my heart Backstreet Boys.jfif'; }}
+              onError={(e) => { e.target.src = '/hafiz1.jpeg'; }}
             />
             {playing && (
               <div style={{
@@ -300,13 +301,13 @@ export default function SpotifyPlayer({ autoPlay = false }) {
                   whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis',
                   letterSpacing: '-0.2px'
                 }}>
-                  Shape of My Heart
+                  Hafizuddin's Song
                 </div>
                 <div style={{
                   fontSize: '0.74rem', color: '#b3b3b3', fontWeight: 500,
                   whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', marginTop: 1
                 }}>
-                  Backstreet Boys
+                  HAPPY 15th Babyy 🤍✨
                 </div>
               </div>
 

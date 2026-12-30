@@ -43,8 +43,8 @@ function LetterTab() {
           width: 36, height: 12, background: 'rgba(122,154,96,0.4)',
           borderRadius: 2, backdropFilter: 'blur(4px)', zIndex: 10
         }} />
-        <img src="/james 5.jfif" alt="James" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-          onError={(e) => { e.target.src = '/james 5.jfif'; }} />
+        <img src="/hafiz5.jpeg" alt="Hafizuddin" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          onError={(e) => { e.target.src = '/hafiz5.jpeg'; }} />
       </div>
 
       {/* Opening Badge Header */}
@@ -57,7 +57,7 @@ function LetterTab() {
         }}>
           <Sparkles size={13} color="#2563eb" />
           <span style={{ fontFamily: 'var(--font-cute)', fontSize: '0.8rem', fontWeight: 700, color: '#1e40af', letterSpacing: '0.5px' }}>
-            HAPPY 21ST BIRTHDAY, JAMES 🍵✨
+            HAPPY 15TH BABYY, HAFIZUDDIN 🤍✨
           </span>
         </div>
 
@@ -66,18 +66,18 @@ function LetterTab() {
           fontFamily: 'var(--font-display)', fontSize: '1.65rem', color: '#1e40af',
           lineHeight: 1.2, margin: '4px 0 10px 0'
         }}>
-          Dearest James,
+          Dearest Hafizuddin,
         </h3>
       </div>
 
       {/* Paragraph 1 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500, letterSpacing: '0.2px' }}>
-        Selamat ulang tahun yang ke-21, James. Semoga setiap langkahmu senantiasa dipenuhi keberkahan, kesehatan, dan kelancaran dalam meraih setiap impian baikmu.
+        happy birthday my lovely manja turn 15 , babyy . semoga setiap langkahmu sentiasa dipenuhi dengan keberkatan , kesihatan dan kelancaran dalam meraih setiap impianmu.
       </p>
 
       {/* Paragraph 2 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 16, fontWeight: 500 }}>
-        Terima kasih telah menjadi pribadi yang hangat dan luar biasa. Bersyukur bisa mengenalmu dan menjadi bagian dari perjalanan yang berharga ini.
+        terima kasih kerana telah menjadi rumah kedua untukku , rumah yang selamat , selesa dan untuk menceritakan semua masalah . saya sangat beesyukur dapat berteme dengan baby dan menjadi sebahagian daripada hidup baby 🤍
       </p>
 
       {/* 🌟 Romantic Quote Highlight Box */}
@@ -101,14 +101,14 @@ function LetterTab() {
             lineHeight: 1.75,
             fontWeight: 600,
           }}>
-            "Setiap momen dan kenangan yang tercipta bersamamu selalu menjadi bagian berharga dalam perjalanan ini. Terima kasih telah hadir dan memberi banyak arti."
+            "being with you feels like home. saya selalu berharap baby selalu bahagia , dihargaii , dicintai dan selesa untuk menjadi diri sendiri dengan saya . i always with you , manja "
           </p>
         </div>
       </div>
 
       {/* Paragraph 3 */}
       <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        Selamat bertambah usia. Semoga di usiamu yang baru ini, kamu senantiasa dikelilingi oleh kebahagiaan, kedamaian, dan orang-orang yang tulus menyayangimu.
+        selamat bertambah umur , hafizuddin . semoga di umur yang ke-15 ini menjadi umur yang paling berarti untuk baby dan semoga baby selalu dikelilingi oleh orang ii yang baik dan orang yang selalu sayangg baby !
       </p>
 
       {/* Handwritten Sign-Off Card */}
@@ -123,7 +123,7 @@ function LetterTab() {
           fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#1e40af',
           lineHeight: 1.35, margin: 0, fontWeight: 700
         }}>
-          Selamat Ulang Tahun yang ke-21, James 🍵✨
+          HAPPY 15th Babyy, Hafizuddin 🤍✨
         </p>
       </div>
     </div>
@@ -151,31 +151,38 @@ function ImpianTab() {
   const dreams = [
     {
       icon: '✈️',
-      badge: 'DREAM 01',
-      title: 'Closing The Distance',
-      text: 'Bisa segera ketemu, ngobrol langsung tanpa terhalang layar HP, dan jalan-jalan bareng menghabiskan waktu tanpa perlu buru-buru bilang pamit.',
+      badge: 'dream 01',
+      title: 'kesihatan yang baik🍃',
+      text: 'semoga birthday baby yang kalini baby akan menjadi lelaki yang ebih sihat dan sentiasa sihat untuk baby menghadapi semua masalah dan cabaran yang akan datang',
       gradient: 'linear-gradient(135deg, rgba(96,165,250,0.2), rgba(163,201,133,0.3))',
     },
     {
-      icon: '🌟',
-      badge: 'DREAM 02',
-      title: 'Endless Support From Afar',
-      text: 'Meskipun jauh, aku bakal selalu ada buat dengerin cerita kamu, dukung setiap langkah, impian, dan karir James. You will never walk alone.',
+      icon: '🌊',
+      badge: 'dream 02',
+      title: 'rezeki yang melimpah ruah 🌊',
+      text: 'semoga baby selalu dimurahkan rezeki dan mendapat rezeki yang tidak terhenti untuk belanja saya . saya harap setiap usaha baby yg baby buat akan dipermudahkan semua .',
       gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(220,252,231,0.4))',
     },
     {
-      icon: '📸',
-      badge: 'DREAM 03',
-      title: 'Creating Real Memories',
-      text: 'Bikin momen-momen manis baru di dunia nyata, foto bareng tanpa dipisah sinyal, dan merayakan ultah selanjutnya berdampingan.',
+      icon: '💫',
+      badge: 'dream 03',
+      title: 'impian baby 💫',
+      text: 'semoga semua impian baby cepat tercapai dan apa yang baby impikan selamani akan tercapai di umur yg ke-15 tahun ini satu persatu , baby jangan pernahh frust or give up okeyh , trust the process .',
       gradient: 'linear-gradient(135deg, rgba(122,154,96,0.2), rgba(224,242,254,0.4))',
     },
     {
-      icon: '💍',
-      badge: 'DREAM 04',
-      title: 'Building Our Forever',
-      text: 'Merawat komitmen, kehangatan, dan rasa percaya ini dengan kuat sampai waktu membawa kita pada masa depan yang indah bersama.',
+      icon: '💪🏻',
+      badge: 'dream 04',
+      title: 'being a strong man 💪🏻',
+      text: 'semoga baby selalu kuat dan menjadi lelaki yang kuat untuk menghadapi semua ujian di hidup baby , always strong tau , saya ada dengan baby selalu.',
       gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(163,201,133,0.35))',
+    },
+    {
+      icon: '🥹',
+      badge: 'dream 05',
+      title: 'kebahagiaan🥹',
+      text: 'semoga baby selalu happy tauu and hari ini hari yang paling happy untuk baby , semoga hari seterusnya jugak baby happy macamni hihihi , sayaa sayanggg babyy !!',
+      gradient: 'linear-gradient(135deg, rgba(96,165,250,0.2), rgba(163,201,133,0.3))',
     },
   ];
 
@@ -282,11 +289,13 @@ function WishesTab() {
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
         {[
-          <span>Semoga di usiamu yang ke-21 ini, James selalu diberikan kesehatan, kelancaran rezeki, dan perlindungan di mana pun kamu berada. 🤲🏻💖</span>,
-          <span>May your days be filled with endless joy and peace, and may the distance never fade that sweet, beautiful smile of yours! ✨</span>,
-          <span>Semoga rasa rindu di antara kita selalu jadi penguat ikatan cinta dan kedewasaan hubungan kita setiap harinya. 🌸</span>,
-          <span>May all your dreams, ambitions, and wishes at 21 come true beautifully, one by one. 🥂</span>,
-          <span>Terima kasih udah bertahan dan selalu memperjuangkan hubungan LDR ini bareng aku. Happy 21st Birthday, my love! 🎂🎁💝</span>
+          <span>semoga di umur ke-15 tahun ini , baby menjadi lelaki yang matang , sentiasa berusaha untuk  memperbaiki diri sendiri dan menjadi anak yang baik , soleh untuk keluarga</span>,
+          <span>semogaa apaa yang babyy belajar disekolah mudah difahami , masuk dalam kepala dan sentiasa mendapat result yang bagus dalam peperiksaan</span>,
+          <span>semoga babyy berkawan dengan orang yang baik ii , xmerosakkan diri babyy , jauhh dari perkara yang xelok dan semoga sentiasa dilindungi oleh Allah SWT</span>,
+          <span>semoga babyy tidakk mudah menyerahhh dengann apaa yang baby inginkan . baby kene selalu percaya diri baby yang baby bolee gapai apa yang baby impikan okayh .</span>,
+          <span>semoga hubungan baby dengan family baby selalu bahagia dan baby menjadi kebanggaan umi n abah</span>,
+          <span>semoga setiap pengalaman baby hadap xkira manis ke pahit , menjadi pengajaran yg berharga untuk baby dan menjadi pengajaran untuk baby terus berusaha tanpa menyerah</span>,
+          <span>sweet fifteen manja , semoga di umur baby sentiasa dikelilingi kebahagiaan hihi , sayaa orang pertama yang bahagia kalau tengok baby bahagia . thankyou always ada susah senangg dengan saya , selalu tolong saya time saya susah , sayang baby sangat ii  , saya appreciate sangat ii effort baby dekat saya , semoga baby sentiasa dibalas dengan kebaikan.</span>
         ].map((item, i) => (
           <div key={i} ref={(el) => itemsRef.current.push(el)} style={{
             display: 'flex', gap: 12, alignItems: 'flex-start',
@@ -306,6 +315,15 @@ function WishesTab() {
             </p>
           </div>
         ))}
+      </div>
+
+      <div ref={(el) => itemsRef.current.push(el)} style={{
+        marginTop: 18, padding: '14px 16px',
+        background: 'linear-gradient(135deg, rgba(240, 249, 255, 0.95) 0%, rgba(236, 248, 229, 0.95) 100%)',
+        borderRadius: 16, border: '1px solid rgba(96,165,250,0.3)',
+        fontSize: '0.8rem', color: 'var(--berry)', lineHeight: 1.65, fontWeight: 500
+      }}>
+        happy birthday baby , semoga sentiasa berdamai dengan apa yang telah terjadi , bersyukur dengan hari ini . semoga apa yang hilang akan diganti dengan yang lebih baik dan apa yang baby impikan bukan sekadar di mimpi tpi menjadi nyata . baby sangat ii berharga bagi saya and saya sangat beruntung dapat lelaki macam baby . baby bukan sekadar cukup untuk saya tapi lebih dari tu . saya selalu sayang kan baby tau !
       </div>
     </div>
   );
@@ -385,7 +403,7 @@ export default function LoveLetter({ onNext }) {
           }}>Surat Ulang Tahun</h2>
           <p style={{
             fontFamily: 'var(--font-cute)', fontSize: '0.84rem', color: '#2563eb', fontWeight: 600,
-          }}>Untuk James 🍵✨</p>
+          }}>Untuk Hafizuddin 🤍✨</p>
 
           <div style={{
             marginTop: 24, fontSize: '0.75rem', fontWeight: 700,
@@ -411,10 +429,10 @@ export default function LoveLetter({ onNext }) {
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: '#1e40af',
               lineHeight: 1.15, marginBottom: 4,
-            }}>Happy Birthday, James! 🎂✨</h1>
+            }}>HAPPY 15th Babyy, Hafizuddin! 🎂✨</h1>
             <p style={{
               fontFamily: 'var(--font-cute)', fontSize: '0.78rem', color: '#4a6b34', fontWeight: 600,
-            }}>Pesan hangat dan doa terbaik di usiamu yang ke-21 🌿</p>
+            }}>Pesan hangat dan doa terbaik di usiamu yang ke-15 🌿</p>
           </div>
 
           {/* Navigation */}

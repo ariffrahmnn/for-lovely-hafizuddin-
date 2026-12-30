@@ -80,7 +80,7 @@ export default function App() {
       {/* Background Layer (visible on non-splash stages) */}
       {stage !== 'splash' && (
         <div className="bg-layer">
-          <img src="/background.jpg" alt="" className="bg-layer__image" />
+          <img src="/hafiz6.jpeg" alt="" className="bg-layer__image" />
           <div className="bg-gradient" />
         </div>
       )}
